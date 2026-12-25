@@ -1,25 +1,11 @@
 # SQL_CrudFiltering Home Task
 --1--
-![alt text](image-2.png)
+<img width="1899" height="994" alt="image" src="https://github.com/user-attachments/assets/a070435a-3a83-4753-9292-f8e3e99b03de" />
 --2--
-![alt text](image-3.png)
+<img width="1225" height="1040" alt="image" src="https://github.com/user-attachments/assets/d67bfcb0-7208-419a-935a-9285b86df0c1" />
 --3--
-![alt text](image-4.png)
+<img width="1711" height="1033" alt="image" src="https://github.com/user-attachments/assets/be214081-40b0-45e0-8e1c-a0a6a57ad8be" />
 --4--
-![alt text](image-5.png)
-![alt text](image-6.png)
-![alt text](image-7.png)
-![alt text](image-8.png)
-![alt text](image-9.png)
-![alt text](image-10.png)
-![alt text](image-11.png)
-![alt text](image-12.png)
-![alt text](image-13.png)
-![alt text](image-14.png)
-![alt text](image-15.png)
-![alt text](image-16.png)
-![alt text](image-17.png)
-![alt text](image-18.png)
-![alt text](image-19.png)
-![alt text](image-20.png)
-![alt text](image-21.png)
+<img width="1117" height="1032" alt="image" src="https://github.com/user-attachments/assets/cc9b985d-d05f-4d1f-bf08-5c5f1a87c300" />
+--5--
+
