@@ -1,7 +1,7 @@
 # SQL_CrudFiltering
 # SQL_CrudFiltering
-![Task 1](image-2.png)
-![Task 2](image-3.png)
+![](image-2.png)
+![](image-3.png)
 ![Task 3](image-4.png)
 ![Task 4](image-5.png)
 ![Task 5](image-6.png)
