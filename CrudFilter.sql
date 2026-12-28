@@ -1,3 +1,4 @@
+//lesson1
 --1-- 
 select * from products;
 
@@ -88,3 +89,56 @@ LIMIT 12;
 SELECT product_name, units_in_stock, discontinued
 FROM products
 WHERE (units_in_stock > 100) OR (discontinued = 1);
+
+
+//lesson2
+
+
+--2.1
+select * from products where product_name like 'Ch%';
+
+--2.2--
+SELECT FROM PRODUCTS WHERE product_name LIKE 	'%s';
+
+--2.3--
+select from products where product_name like '%on%';
+
+--2.4--
+select from products where product_name like 'Ch___';
+
+--2.5--
+select from customers where country in ('Germany', 'France', 'Brazil');
+
+--2.6--
+select from products where unit_price between 10 and 30;
+
+--2.7--
+select sum(units_in_stock) as total_units from products;
+
+--2.8--
+select avg(unit_price) as avg_price from products;
+
+--2.9--
+select count(*) as total_rows from products;
+
+--2.10--
+select  min (unit_price) as min_price, max (unit_price) as max_price from products ;
+
+--2.11- 
+select * from customers where country not in ('Germany', 'France');
+
+--2.12--
+select * from products where unit_price not between 10 and 30;
+
+--2.13--
+select * from products where 	product_name not like 'Ch%';
+
+--2.14--
+select * from products where 	product_name ilike 'chai%';
+
+--2.15--
+select order_id, customer_id, order_date from orders
+where  order_date >= DATE '1997-01-01'
+  AND order_date <  DATE '1998-01-01';
+
+--2.16--
