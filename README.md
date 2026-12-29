@@ -43,4 +43,63 @@
  
  
  
-  THE END!
+  THE END OF FIRST LESSON!
+
+
+
+--2.1--
+<img width="1919" height="950" alt="image" src="https://github.com/user-attachments/assets/4c89037b-b9f9-42b8-8b31-64f0b1093f07" />
+--2.2--
+<img width="1494" height="839" alt="image" src="https://github.com/user-attachments/assets/b6ad2831-84bc-4bdf-af20-edae0b88b99e" />
+--2.3--
+<img width="1493" height="843" alt="image" src="https://github.com/user-attachments/assets/1b989e13-9cdf-4d90-bbaf-119031d103e9" />
+--2.4--
+<img width="1349" height="906" alt="image" src="https://github.com/user-attachments/assets/4c19ef33-7c12-4432-9e58-fdfea0b515e8" />
+--2.5--
+<img width="1919" height="1014" alt="image" src="https://github.com/user-attachments/assets/ac6876b5-d2b5-4fda-a71f-1b12a6422aa6" />
+--2.6--
+<img width="1919" height="1027" alt="image" src="https://github.com/user-attachments/assets/d7cbc235-ac9d-40f0-825a-4f5107197ff5" />
+--2.7--
+<img width="912" height="408" alt="image" src="https://github.com/user-attachments/assets/f1932593-2c11-450f-97d3-b78282872f8a" />
+--2.8--
+<img width="1449" height="693" alt="image" src="https://github.com/user-attachments/assets/0650a6f1-8f70-49f9-b5ca-37e51a8ac3d6" />
+--2.9--
+ <img width="1543" height="711" alt="image" src="https://github.com/user-attachments/assets/27b9c8cc-3b5c-4533-a249-87fff0c69774" />
+--2.10--
+<img width="1656" height="873" alt="image" src="https://github.com/user-attachments/assets/086a28fc-4960-4f59-8eab-43b4a90b734e" />
+--2.11--
+<img width="1849" height="665" alt="image" src="https://github.com/user-attachments/assets/2f865ea0-33b0-4c54-98b0-771c4579d93b" />
+--2.12--
+ <img width="1919" height="849" alt="image" src="https://github.com/user-attachments/assets/4d0cd6df-f602-443f-93f7-0df38ce08f40" />
+--2.13--
+<img width="1899" height="1034" alt="image" src="https://github.com/user-attachments/assets/e1609b3e-f7e6-43cb-8dd3-36f5eba2f23b" />
+--2.14--
+<img width="1614" height="418" alt="image" src="https://github.com/user-attachments/assets/a0e88ac3-5d0d-4d77-a792-e7d8b6ac7ecc" />
+--2.15--
+<img width="1296" height="1019" alt="image" src="https://github.com/user-attachments/assets/53e25eef-97a7-4055-8b83-3b5aae0880dc" />
+--2.16--
+<img width="1917" height="1033" alt="image" src="https://github.com/user-attachments/assets/78bccd59-7ef8-4a20-8296-e7b03ddbe9e7" />
+--2.17--
+<img width="1919" height="847" alt="image" src="https://github.com/user-attachments/assets/e51a59d7-6a8d-4877-bc58-53221f9aacf6" />
+--2.18--
+<img width="1173" height="1037" alt="image" src="https://github.com/user-attachments/assets/236b1b11-9612-4afa-921d-247adef33a8a" />
+--2.19--
+<img width="1055" height="444" alt="image" src="https://github.com/user-attachments/assets/074db570-b8bd-4faf-939b-bedd4092623f" />
+--2.20--
+<img width="1919" height="1025" alt="image" src="https://github.com/user-attachments/assets/41c313ef-116f-46fe-9bda-759b61b6662d" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
