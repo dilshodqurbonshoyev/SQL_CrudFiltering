@@ -94,6 +94,7 @@ WHERE (units_in_stock > 100) OR (discontinued = 1);
 //lesson2
 
 
+
 --2.1
 select * from products where product_name like 'Ch%';
 
@@ -142,3 +143,32 @@ where  order_date >= DATE '1997-01-01'
   AND order_date <  DATE '1998-01-01';
 
 --2.16--
+select * from products
+where unit_price > any (
+    select unit_price from products
+    where category_id = 1 and unit_price is not null);
+
+--2.17--
+select * from products
+where unit_price > all (
+    select unit_price from products
+    where category_id = 1 and unit_price is not null);
+
+--2.18--
+select c.customer_id, c.company_name
+from customers c
+where exists (
+    select 1 from orders o
+    where o.customer_id = c.customer_id);
+
+--2.19--
+select c.customer_id, c.company_name
+from customers c
+where not exists (
+    select 1 from orders o where o.customer_id = c.customer_id);
+
+-- 2.20--
+select * from products
+where unit_price is not null
+order by unit_price, product_id
+limit  10 offset 5;
